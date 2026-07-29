@@ -63,6 +63,9 @@ MISTRAL_API_KEY=YOUR_API_KEY
 ```bash
 streamlit run app.py
 ```
+
+Demo:https://mood-based-ai-chatbot-mj4cgxcbxqudky4odtgjjl.streamlit.app/
+
 ## 👨‍💻 Author
 
 **Luvkush Singh**
