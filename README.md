@@ -63,11 +63,6 @@ MISTRAL_API_KEY=YOUR_API_KEY
 ```bash
 streamlit run app.py
 ```
-
-## 📸 Demo
-
-Add screenshots of your chatbot here after deployment.
-
 ## 👨‍💻 Author
 
 **Luvkush Singh**
